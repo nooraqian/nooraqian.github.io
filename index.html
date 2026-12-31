@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noora Games — Don't Wash It, Raccoon!</title>
+    <meta
+      name="description"
+      content="Noora Games is an independent casual puzzle studio behind Don't Wash It, Raccoon! — a cozy 3D color-sorting puzzle adventure on Android."
+    />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <style>
+      :root {
+        --bg: #f6f1e7;
+        --card: #ffffff;
+        --ink: #2c241d;
+        --muted: #66584b;
+        --green: #2c6433;
+        --gold: #e59a28;
+        --border: #e5dccd;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 28px 16px 64px;
+        background: radial-gradient(circle at top, #fffaf0 0%, var(--bg) 65%);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 860px;
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand img {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(44, 36, 29, 0.14);
+      }
+      .brand strong {
+        display: block;
+        font-size: 1.25rem;
+        color: var(--green);
+      }
+      .brand span {
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      nav {
+        display: flex;
+        gap: 16px;
+        font-size: 0.95rem;
+      }
+      nav a {
+        color: var(--green);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 12px 36px rgba(44, 36, 29, 0.08);
+      }
+      .hero img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .body {
+        padding: 28px 28px 32px;
+      }
+      .badge {
+        display: inline-block;
+        background: #eaf5eb;
+        color: var(--green);
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 1.85rem;
+        color: var(--ink);
+      }
+      .lead {
+        margin: 0 0 22px;
+        color: var(--muted);
+        font-size: 1.03rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin: 22px 0 26px;
+      }
+      .feat {
+        background: #fbf8f2;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+      }
+      .feat h3 {
+        margin: 0 0 6px;
+        font-size: 1rem;
+        color: var(--green);
+      }
+      .feat p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 11px 20px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      .btn-primary {
+        background: var(--green);
+        color: #ffffff;
+      }
+      .btn-secondary {
+        background: #f3ede2;
+        color: var(--ink);
+      }
+      footer {
+        margin-top: 26px;
+        text-align: center;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      footer a {
+        color: var(--green);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <img src="./icon.png" alt="Don't Wash It, Raccoon! Icon" />
+          <div>
+            <strong>Noora Games</strong>
+            <span>Independent Casual Puzzle Studio</span>
+          </div>
+        </div>
+        <nav>
+          <a href="./privacy-policy.html">Privacy Policy</a>
+          <a href="mailto:khaleesinoora@gmail.com">Support</a>
+        </nav>
+      </header>
+
+      <article class="card">
+        <div class="hero">
+          <img src="./feature.png" alt="Don't Wash It, Raccoon! Artwork" />
+        </div>
+        <div class="body">
+          <span class="badge">Coming to Google Play · Android</span>
+          <h1>Don't Wash It, Raccoon!</h1>
+          <p class="lead">
+            Sort fluffy cotton candy with adorable 3D raccoons—just try not to laugh when they wash their full
+            baskets into sparkling bubbles! Clear pixel-art easels from the bottom up, master 5 tree stumps, and
+            assemble 100 cozy illustrated forest storybook chapters.
+          </p>
+
+          <div class="grid">
+            <div class="feat">
+              <h3>100 Storybook Chapters</h3>
+              <p>Complete handcrafted cotton-candy pixel canvases to unlock charming 3D jigsaw albums.</p>
+            </div>
+            <div class="feat">
+              <h3>Hilarious Wash Payoff</h3>
+              <p>Every filled woven basket triggers a snappy comedy wash-and-melt celebration.</p>
+            </div>
+            <div class="feat">
+              <h3>Daily &amp; Endless Modes</h3>
+              <p>Play a fresh 8-color Daily Challenge or push your strategy in Endless Streak mode.</p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="./privacy-policy.html">Read Privacy Policy</a>
+            <a class="btn btn-secondary" href="mailto:khaleesinoora@gmail.com">Contact Support</a>
+          </div>
+        </div>
+      </article>
+
+      <footer>
+        &copy; 2026 Noora Games &middot;
+        <a href="./privacy-policy.html">Privacy Policy</a> &middot;
+        <a href="./app-ads.txt">app-ads.txt</a> &middot;
+        <a href="mailto:khaleesinoora@gmail.com">khaleesinoora@gmail.com</a>
+      </footer>
+    </div>
+  </body>
+</html>
